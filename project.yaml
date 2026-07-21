@@ -1,0 +1,4 @@
+github:
+  repo: https://github.com/loginovurin-svg/tui-test-v2.git
+  branch: main
+build: echo "Build is done via GitHub Actions"
