@@ -12,6 +12,8 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
+      - name: Generate Gradle wrapper
+        run: gradle wrapper
       - name: Build with Gradle
         run: ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
